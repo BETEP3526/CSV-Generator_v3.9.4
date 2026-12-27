@@ -237,4 +237,9 @@ CSV одного заказа: `CSV-задания\ДД.ММ.ГГГГ\номер
 
 ## Связь с Android-приложением
 
-CSV из этой программы рассчитан на TCScanner V3. В приложении открывается папка с заданиями, сборщик сканирует штрихкоды, на экране видны адрес, артикул, описание и прогресс. Подробности — в `README_Android_GitHub.md`.
+CSV из этой программы рассчитан на [TCScanner V3](https://github.com/BETEP3526/TCScanner_v3) , но может применятся и для других программ если им подходит такой вывод. В приложении открывается папка с заданиями, сборщик сканирует штрихкоды, на экране видны адрес, артикул, описание и прогресс. Подробности — в `README_Android_GitHub.md`.
+
+<img width="1920" height="1040" alt="Main" src="https://github.com/user-attachments/assets/1d3d7b68-e38e-4255-a7fe-e8954048810b" />
+<img width="1920" height="1040" alt="Second" src="https://github.com/user-attachments/assets/6a4f27f4-36ca-4373-b724-a660f5e6adce" />
+<img width="1920" height="1040" alt="Third" src="https://github.com/user-attachments/assets/66905dfc-1196-4884-b9bb-64eca678b73f" />
+<img width="1920" height="1040" alt="Foruth" src="https://github.com/user-attachments/assets/75b480ca-14ad-4d6d-899e-e605ab872b9e" />
